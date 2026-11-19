@@ -3,6 +3,7 @@
 -- Add any additional keymaps here
 
 vim.keymap.set("n", "<leader>h", function()
-    Snacks.dashboard()
+  Snacks.dashboard()
 end, { desc = "Open Dashboard" })
 vim.keymap.set("n", "<C-c>", "<cmd>ClaudeCode<cr>", { desc = "Open Claude Code" })
+vim.keymap.set("i", "<C-BS>", "<C-w>", { noremap = true })
