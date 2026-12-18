@@ -5,5 +5,5 @@
 vim.keymap.set("n", "<leader>h", function()
   Snacks.dashboard()
 end, { desc = "Open Dashboard" })
-vim.keymap.set({ "n", "t" }, "<C-c>", "<cmd>ClaudeCode<cr>", { desc = "Open Claude Code" })
+vim.keymap.set({ "n", "t" }, "<C-a>", "<cmd>ClaudeCode<cr>", { desc = "Open Claude Code" })
 vim.keymap.set("i", "<C-BS>", "<C-w>", { noremap = true })
